@@ -1,0 +1,142 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  z-index: 1000;
+}
+
+.container {
+  max-width: 1320px;
+  width: 90%;
+  height: 100%;
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  height: 48px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #ff9d00;
+}
+
+.active {
+  color: #ff9d00 !important;
+}
+
+.dropdown {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.phone {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.phone svg {
+  color: #ff9d00;
+  font-size: 26px;
+}
+
+.phone span {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.mobileBtn {
+  display: none;
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.mobileMenu {
+  position: absolute;
+  top: 100px;
+  left: 0;
+  width: 100%;
+  background: #000;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  max-height: 0;
+  overflow: hidden;
+
+  transition: 0.4s ease;
+}
+
+.mobileMenu a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+.mobileMenuOpen {
+  max-height: 500px;
+  padding: 30px;
+}
+
+@media (max-width: 1100px) {
+  .nav {
+    gap: 25px;
+  }
+
+  .phone span {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 992px) {
+  .nav,
+  .phone {
+    display: none;
+  }
+
+  .mobileBtn {
+    display: block;
+  }
+}
+
+@media (max-width: 576px) {
+  .header {
+    height: 80px;
+  }
+
+  .mobileMenu {
+    top: 80px;
+  }
+
+  .logo img {
+    height: 40px;
+  }
+}

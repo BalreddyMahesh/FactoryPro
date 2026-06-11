@@ -1,0 +1,380 @@
+.about {
+  position: relative;
+  padding: 100px 120px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.bgFactory {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  width: 650px;
+  max-width: 40%;
+
+  opacity: 1;
+
+  pointer-events: none;
+  z-index: 1;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+
+  max-width: 1320px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 560px 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* LEFT */
+
+.imageSection {
+  position: relative;
+  width: 560px;
+  height: 620px;
+}
+
+.imageOne {
+  width: 280px;
+  height: 200px;
+  object-fit: cover;
+
+  border-radius: 36px;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.imageTwo {
+  width: 400px;
+  height: 500px;
+  object-fit: cover;
+
+  border: 10px solid #fff;
+  border-radius: 40px;
+
+  position: absolute;
+  left: 160px;
+  top: 120px;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+.experience {
+  position: absolute;
+  top: 45px;
+  left: 300px;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.experience h2 {
+  font-size: 50px;
+  font-weight: 800;
+  color: #ff9d00;
+  line-height: 1;
+}
+
+.experience span {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* RIGHT */
+
+.subtitle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+
+  color: #222;
+}
+
+.icon {
+  color: #ff9d00;
+  font-size: 18px;
+}
+
+.content h2 {
+  margin-top: 18px;
+  color: #222;
+  font-size: clamp(36px, 4vw, 50px);
+  line-height: 1.1;
+  font-weight: 700;
+}
+.headingNormal{
+  font-weight: 400;
+}
+
+.content h2 span {
+  display: block;
+  
+}
+
+.headingBold {
+  font-weight: 800;
+}
+
+.content p {
+  margin-top: 24px;
+
+  color: #666;
+  font-size: 18px;
+  line-height: 1.9;
+
+  max-width: 620px;
+}
+
+.features {
+  margin-top: 35px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.features div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 18px;
+  color: #222;
+}
+
+.checkIcon {
+  width: 18px;
+  height: 18px;
+}
+
+/* BUTTON + RATING */
+
+.bottomRow {
+  margin-top: 50px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.linkBtn {
+  display: flex;
+  align-items: center;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.linkText {
+  height: 56px;
+  padding: 0 28px;
+
+  display: flex;
+  align-items: center;
+
+  background: #ffffff;
+
+  border: 2px solid #ff9d00;
+  border-right: none;
+
+  border-radius: 14px 0 0 14px;
+
+  color: #222;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.linkIcon {
+  width: 56px;
+  height: 56px;
+
+  background: #ff9d00;
+  color: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 0 14px 14px 0;
+
+  font-size: 22px;
+}
+
+.ratingCard {
+  width: 260px;
+  height: 260px;
+
+  background: #f8f8f8;
+  border-radius: 40px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.ratingCard h3 {
+  color: #ff9d00;
+  font-size: 28px;
+  letter-spacing: 6px;
+
+  margin-bottom: 24px;
+}
+
+.ratingCard span {
+  color: #8a8a8a;
+  font-size: 18px;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .about {
+    padding: 90px 40px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    gap: 70px;
+  }
+
+  .imageSection {
+    margin: 0 auto;
+  }
+
+  .bgFactory {
+    width: 420px;
+  }
+
+  .bottomRow {
+    justify-content: flex-start;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .about {
+    padding: 80px 20px;
+  }
+
+  .imageSection {
+    width: 420px;
+    height: 500px;
+  }
+
+  .imageOne {
+    width: 220px;
+    height: 160px;
+  }
+
+  .imageTwo {
+    width: 300px;
+    height: 380px;
+
+    left: 110px;
+    top: 110px;
+  }
+
+  .experience {
+    left: 230px;
+  }
+
+  .content h2 {
+    font-size: 40px;
+  }
+
+  .content p,
+  .features div {
+    font-size: 16px;
+  }
+
+  .ratingCard {
+    width: 220px;
+    height: 220px;
+  }
+
+  .bgFactory {
+    width: 280px;
+    opacity: 0.4;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 576px) {
+  .about {
+    padding: 70px 16px;
+  }
+
+  .imageSection {
+    width: 320px;
+    height: 390px;
+  }
+
+  .imageOne {
+    width: 160px;
+    height: 110px;
+  }
+
+  .imageTwo {
+    width: 240px;
+    height: 300px;
+
+    left: 75px;
+    top: 90px;
+  }
+
+  .experience {
+    left: 170px;
+    top: 20px;
+  }
+
+  .experience h2 {
+    font-size: 36px;
+  }
+
+  .content h2 {
+    font-size: 30px;
+  }
+
+  .bottomRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ratingCard {
+    width: 180px;
+    height: 180px;
+    border-radius: 28px;
+  }
+
+  .ratingCard h3 {
+    font-size: 20px;
+    letter-spacing: 3px;
+  }
+
+  .ratingCard span {
+    font-size: 14px;
+  }
+
+  .bgFactory {
+    width: 220px;
+  }
+}

@@ -1,0 +1,135 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  
+}
+
+.categoryCard {
+  background: #ffffff;
+  border-radius: 24px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+.categoryCard h3 {
+  background: #ff9d00;
+  color: white;
+
+  padding: 30px 40px;
+
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.categoryCard button {
+  width: 100%;
+
+  border: none;
+  background: transparent;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 35px;
+  cursor: pointer;
+  color: #777;
+  font-size: 16px;
+  border-bottom: 1px solid #ececec;
+}
+
+.categoryCard button:last-child {
+  border-bottom: none;
+}
+
+.categoryCard button svg {
+  font-size: 16px;
+  color: #222;
+}
+
+.active {
+  color: #222 !important;
+}
+
+.helpCard {
+  position: relative;
+  min-height: 520px;
+  padding: 30px;
+  border-radius: 24px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+.helpLogo {
+  width: 170px;
+  height: auto;
+
+  position: relative;
+  z-index: 2;
+
+  display: block;
+}
+
+.helpCard::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.helpCard * {
+  position: relative;
+  z-index: 2;
+}
+
+.helpCard h4 {
+  color: white;
+  font-size: 50px;
+  font-weight: 300;
+  line-height: 1.1;
+
+  margin: 70px 0 20px;
+}
+
+.helpCard p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 40px;
+}
+
+.helpCard div {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+
+  margin-bottom: 24px;
+}
+
+.helpCard svg {
+  width: 52px;
+  height: 52px;
+
+  padding: 14px;
+
+  border-radius: 12px;
+
+  background: rgba(255, 157, 0, 0.2);
+
+  color: #ff9d00;
+}
+
+@media (max-width: 992px) {
+  .helpCard {
+    min-height: auto;
+  }
+
+  .helpCard h4 {
+    font-size: 42px;
+  }
+}

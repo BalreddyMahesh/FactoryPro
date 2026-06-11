@@ -1,0 +1,302 @@
+.footer {
+  position: relative;
+  background: #222222;
+  overflow: hidden;
+  padding-top: clamp(70px, 8vw, 120px);
+  color: #ffffff;
+}
+
+.bgImage {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  width: 850px;
+  max-width: 55%;
+
+  opacity: 1;
+
+  pointer-events: none;
+  z-index: 0;
+}
+
+.container {
+  width: min(1280px, calc(100% - 40px));
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* ==========================
+   TOP SECTION
+========================== */
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.top h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.2;
+  font-weight: 300;
+  margin-bottom: 16px;
+  color: #ffffff;
+}
+
+.top p {
+  color: rgba(255, 255, 255, 0.75);
+  max-width: 760px;
+  font-size: clamp(14px, 1.5vw, 16px);
+  line-height: 1.8;
+}
+
+/* ==========================
+   CTA BUTTON
+========================== */
+
+.circleBtn {
+  position: relative;
+
+  width: clamp(90px, 10vw, 130px);
+  height: clamp(90px, 10vw, 130px);
+
+  border-radius: 50%;
+  background: #ff9d00;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  flex-shrink: 0;
+
+  transition: transform 0.3s ease;
+}
+
+.circleBtn:hover {
+  transform: scale(1.05);
+}
+
+.circleBtn svg:not(.rotatingText) {
+  font-size: clamp(28px, 3vw, 40px);
+  color: white;
+}
+
+.rotatingText {
+  position: absolute;
+  inset: 0;
+  animation: spin 12s linear infinite;
+}
+
+.rotatingText text {
+  fill: white;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==========================
+   DIVIDERS
+========================== */
+
+.divider,
+.bottomDivider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.divider {
+  margin: clamp(40px, 5vw, 70px) 0;
+}
+
+.bottomDivider {
+  margin-top: clamp(40px, 5vw, 70px);
+}
+
+/* ==========================
+   CONTENT GRID
+========================== */
+
+.content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: clamp(30px, 4vw, 80px);
+}
+
+.logo {
+  width: clamp(160px, 18vw, 210px);
+  margin-bottom: 24px;
+}
+
+.company p {
+  max-width: 340px;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.8;
+  font-size: clamp(14px, 1.5vw, 16px);
+}
+
+.socials {
+  display: flex;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.socials a {
+  width: 46px;
+  height: 46px;
+
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ff9d00;
+  transition: all 0.3s ease;
+}
+
+.socials a:hover {
+  background: #ff9d00;
+  color: #ffffff;
+}
+
+.content h4 {
+  margin-bottom: 24px;
+  font-size: clamp(18px, 2vw, 20px);
+  font-weight: 600;
+}
+
+.content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.content li {
+  margin-bottom: 18px;
+}
+
+.content li a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+  cursor: pointer;
+
+  font-size: clamp(14px, 1.5vw, 16px);
+}
+
+.content li a:hover {
+  color: #ff9d00;
+}
+
+/* ==========================
+   COPYRIGHT
+========================== */
+
+.copyright {
+  text-align: center;
+  padding: 32px 0;
+
+  color: rgba(255, 255, 255, 0.75);
+  font-size: clamp(14px, 1.5vw, 16px);
+}
+
+/* ==========================
+   LARGE TABLET
+========================== */
+
+@media (max-width: 1024px) {
+  .top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 768px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  .top h2 {
+    font-size: 32px;
+  }
+
+  .content h4 {
+    font-size: 18px;
+  }
+
+  .top p,
+  .company p,
+  .content li a,
+  .copyright {
+    font-size: 14px;
+  }
+
+  .content {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .bgImage {
+    width: 400px;
+  }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 576px) {
+  .container {
+    width: calc(100% - 24px);
+  }
+
+  .top {
+    gap: 24px;
+  }
+
+  .top h2 {
+    font-size: 28px;
+  }
+
+  .content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .company p {
+    max-width: 100%;
+  }
+
+  .circleBtn {
+    width: 90px;
+    height: 90px;
+  }
+
+  .bgImage {
+    width: 250px;
+  }
+
+  .copyright {
+    padding: 24px 0;
+  }
+}

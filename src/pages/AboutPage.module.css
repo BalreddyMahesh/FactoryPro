@@ -1,0 +1,25 @@
+.approachWrapper {
+  position: relative;
+}
+
+.missionWrapper {
+  position: relative;
+  margin-top: -170px;
+  z-index: 10;
+
+  width: min(1320px, calc(100% - 40px));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 992px) {
+  .missionWrapper {
+    margin-top: -80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .missionWrapper {
+    margin-top: -40px;
+  }
+}

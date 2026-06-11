@@ -1,0 +1,39 @@
+.logo {
+  position: relative;
+  width: 70px;
+  height: 70px;
+}
+
+.ray {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+
+  width: 12px;
+  height: 34px;
+
+  background: #ff9900;
+
+  transform-origin: center 40px;
+
+  clip-path: polygon(
+    25% 0%,
+    100% 0%,
+    75% 100%,
+    0% 100%
+  );
+}
+
+.center {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+
+  background: white;
+  border-radius: 50%;
+
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, -50%);
+} 
